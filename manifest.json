@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "GCalendar to Obsidian",
+  "version": "1.0.0",
+  "description": "Create Obsidian notes from Google Calendar events with one click.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://calendar.google.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://calendar.google.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "GCalendar to Obsidian Settings",
+    "default_icon": "icons/icon.svg"
+  },
+  "icons": {
+    "16": "icons/icon.svg",
+    "48": "icons/icon.svg",
+    "128": "icons/icon.svg"
+  }
+}

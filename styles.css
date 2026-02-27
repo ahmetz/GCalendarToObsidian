@@ -1,0 +1,45 @@
+/* GCalendar to Obsidian - styles.css
+   Styles the injected Obsidian button to blend naturally with
+   Google Calendar's existing action toolbar.
+*/
+
+.gcal-obsidian-btn {
+  /* Reset */
+  all: unset;
+  box-sizing: border-box;
+
+  /* Match Google Calendar's icon button sizing */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+
+  /* Neutral colour that matches GCal's toolbar icons */
+  color: #5f6368;
+
+  /* Smooth transitions for hover / active states */
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.gcal-obsidian-btn:hover {
+  background-color: rgba(95, 99, 104, 0.1);
+  color: #7c3aed; /* Obsidian purple on hover */
+}
+
+.gcal-obsidian-btn:active {
+  background-color: rgba(124, 58, 237, 0.15);
+  color: #7c3aed;
+}
+
+.gcal-obsidian-btn:focus-visible {
+  outline: 2px solid #7c3aed;
+  outline-offset: 2px;
+}
+
+.gcal-obsidian-btn svg {
+  pointer-events: none;
+  display: block;
+}
